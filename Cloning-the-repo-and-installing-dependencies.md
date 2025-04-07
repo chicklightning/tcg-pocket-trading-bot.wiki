@@ -5,7 +5,7 @@ You will need to install the following major dependencies to get started:
 3. [PostgreSQL](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-postgresql)
 4. [Discord](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-discord)
 
-It's also recommended that you install GitHub for Desktop if you're unfamiliar with Git. The section on cloning the repository will assume you are using this program to do this.
+It's also recommended that you install GitHub Desktop if you're unfamiliar with Git. The section on cloning the repository will assume you are using this program to do this.
 
 ## Installing Git
 To install Git, you can follow their instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) or go directly to their [Downloads](https://git-scm.com/downloads) page. Use all of the default setup options during installation.
@@ -39,10 +39,10 @@ Discord is a VOIP (Voice Over IP) application that lets users communicate via te
 
 ---
 
-## Installing GitHub for Desktop
+## Installing GitHub Desktop
 Go to the [Download](https://desktop.github.com/download/) page. Install with all of the default setup options.
 
-### About GitHub for Desktop
+### About GitHub Desktop
 This provides a nice user interface for us to clone the repository and update it when necessary instead of needing to use Git commands in the Command terminal.
 
 # After installation
@@ -51,7 +51,7 @@ After installing every dependency, it is *highly* recommended that you restart y
 # Cloning the repository
 You will need to:
 1. Create a GitHub account [here](https://github.com/signup) (if you don't have one)
-1. Sign in to this account on GitHub for Desktop
+1. Sign in to this account on GitHub Desktop
 1. Go to the main page for this repository [here](https://github.com/chicklightning/tcg-pocket-trading-bot)
 1. Under the button "Code", select "Open with GitHub Desktop" (see image below)
 1. Choose a place to save the code to your computer that you can easily access later
