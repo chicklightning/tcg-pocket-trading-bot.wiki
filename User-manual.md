@@ -36,3 +36,6 @@ This command returns the list of cards you want other users to trade to you. Eac
 
 #### Filtering
 You can optionally filter the list based on rarity (1-5, 1 being ♦️, 2 being ♦️♦️, etc., and 5 being ⭐) or on card set (i.e. Triumphant Light). You can only pick one rarity and/or one set, so you can show all ⭐ cards you want from Genetic Apex, but not all ♦️ and ♦️♦️ cards. The default filtering is all rarities and all card sets if you do not choose an option for either.
+
+#### Target
+You can request to see another user's list of desired trade cards by typing their handle (using "@") in the "target" option.
