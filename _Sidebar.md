@@ -9,6 +9,8 @@
     * [After installation][afterinstall]
     * [Cloning the repository][clonerepos]
   * [Creating your bot in the Discord Developer Portal][discorddevportal]
+    * [Setting up your bot in Discord][discordbot]
+    * [Adding your bot to servers][addbot]
   * [Setting up your PostgreSQL database][postgres]
   * [Setting up your project environment variables][envvariables]
   * [Running the bot locally][runlocal]
@@ -36,6 +38,8 @@
 [afterinstall]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#after-installation
 [clonerepos]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#cloning-the-repository
 [discorddevportal]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Creating-your-bot-in-the-Discord-Developer-Portal
+[discordbot]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Creating-your-bot-in-the-Discord-Developer-Portal#setting-up-your-bot-in-discord
+[addbot]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Creating-your-bot-in-the-Discord-Developer-Portal#adding-your-bot-to-servers
 [postgres]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-PostgreSQL-database
 [envvariables]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables
 [runlocal]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally
