@@ -31,5 +31,8 @@ You're now ready to run the bot!
 
 1. In the same terminal, type `npm run local` and hit "Enter"
     - You should see some text, then a message at the end like "[LOG] Ready! Logged in as YOURBOTNAME."
+1. Keep this terminal open until you are ready to shut off the bot
+
+You can shut off the bot by pressing Ctrl + C, then typing "y" to end the process, or it will shut off automatically when your computer shuts off.
 
 Your bot is now ready to receive commands and respond to users. Congrats! 🎊
