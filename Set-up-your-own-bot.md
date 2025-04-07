@@ -6,4 +6,6 @@ Here's instructions on how you can set up your own version of the bot from scrat
 1. [Setting up your project environment variables](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables)
 1. [Running the bot locally](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally)
 
+**NOTE**: This tutorial assumes you are working in Windows. The steps are similar for Mac or Linux but not quite the same.
+
 If you know the basics of how to clone a GitHub repository and install the necessary dependencies (or you have Node.js/Postgres already installed on your computer), you can skip to step 2.
