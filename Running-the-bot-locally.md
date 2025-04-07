@@ -1,1 +1,35 @@
-stub
+Now it's time for us to download code from our Node.js package dependencies, populate the database, and run our bot for the first time!
+
+# Install node_modules
+This step downloads all the code we need to run the bot from our package dependencies.
+
+1. Navigate to the project's root directory in File Explorer
+1. Right-click somewhere inside the folder (not on a specific file or subfolder) and select "Open in Terminal"
+1. Type `node -v` and hit "Enter" in the Command terminal that appears to verify you've installed Node.js correctly
+    - If you don't see something like `v22.14.0`, go back to the instructions for [installing Node.js](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-nodejs) and make sure you've restarted your computer since installation
+1. Type `npm install` and hit "Enter"
+
+# Create database tables and scrape cards
+Creating database tables will allow our code to write records to those tables for users and trades. Scraping the cards makes sure we have our database prepopulated with cards users can add to their lists to trade with.
+
+1. In the same terminal, type `sequelize db:migrate` and hit "Enter"
+    - You should see the script create tables for "Cards", "Users", "Trades", and "UserCards"
+    - If this step fails, go back to the instructions for [setting up your Postgres database](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-PostgreSQL-database) and make sure you've done the steps correctly, such as naming your database the correct name
+1. Type `npm run get-cards` and hit "Enter"
+    - You should see a lot of text appear and some familiar Pokemon names, and at the end "[LOG] Successfully scraped ## tradeable cards."
+    - If this step fails, go back to the instructions for [setting up your Postgres database](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-PostgreSQL-database) or [setting up your Postgres environment variables](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#add-postgres-connection-information) to make sure your bot can connect to the database
+
+# Register bot commands
+You now need to register the bot's slash commands with Discord. After running this script, it can take up to an hour for you to see your slash commands appear in servers where your bot is, or in private messages to your bot.
+
+1. In the same terminal, type `npm run deploy-commands` and hit "Enter"
+   - You should see a message at the end like "[LOG] Successfully reloaded ## application (/) commands."
+   - If this step fails, go back to the instructions for [setting up your Discord environment variables](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#grab-discord-token-and-client-id) to make sure your bot can connect to Discord servers properly
+
+# Run the bot
+You're now ready to run the bot!
+
+1. In the same terminal, type `npm run local` and hit "Enter"
+    - You should see some text, then a message at the end like "[LOG] Ready! Logged in as YOURBOTNAME."
+
+Your bot is now ready to receive commands and respond to users. Congrats! 🎊
