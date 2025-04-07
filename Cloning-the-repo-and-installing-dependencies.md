@@ -5,6 +5,8 @@ You will need to install the following major dependencies to get started:
 3. [PostgreSQL](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-postgresql)
 4. [Discord](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-discord)
 
+It's also recommended that you install GitHub for Desktop if you're unfamiliar with Git. The section on cloning the repository will assume you are using this program to do this.
+
 ## Installing Git
 To install Git, you can follow their instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) or go directly to their [Downloads](https://git-scm.com/downloads) page. Use all of the default setup options during installation.
 
@@ -37,5 +39,14 @@ Discord is a VOIP (Voice Over IP) application that lets users communicate via te
 
 ---
 
+## Installing GitHub for Desktop
+Go to the [Download](https://desktop.github.com/download/) page. Install with all of the default setup options.
+
+### About GitHub for Desktop
+This provides a nice user interface for us to clone the repository and update it when necessary instead of needing to use Git commands in the Command terminal.
+
 # After installation
-After installing every dependency, it is *highly* recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command Terminal from anywhere, rather than using the programs where they are located.
+After installing every dependency, it is *highly* recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command terminal from anywhere, rather than using the programs where they are located.
+
+# Cloning the repository
+Now we need to get the bot files onto your computer.
