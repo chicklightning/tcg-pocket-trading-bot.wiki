@@ -34,3 +34,8 @@ You probably have Discord installed already, but if you don't, you can download 
 
 ### About Discord
 Discord is a VOIP (Voice Over IP) application that lets users communicate via text messages or voice/video calls. It provides a host of APIs that allow people like me to build bots like this. Bots can then read your messages or command requests and then respond to you via the app.
+
+---
+
+# After installation
+After installing every dependency, it is *highly* recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command Terminal from anywhere, rather than using the programs where they are located.
