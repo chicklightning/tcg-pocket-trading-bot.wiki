@@ -1,4 +1,4 @@
-Here's instructions on how you can set up your own version of the bot from scratch.
+Here's instructions on how you can set up your own version of the bot from scratch. You'll want to read the introduction before your get started, especially if you've never done something like this before. Then you'll want to read:
 
 1. Cloning the repo and installing dependencies
 1. Setting up your project environment variables
