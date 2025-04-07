@@ -4,8 +4,6 @@
 * [Set up your own bot][setup]
   * [Introduction][intro]
     * [Risks of running your own bot locally][risks]
-      * [Resources][risksresources]
-      * [Security][riskssecurity]
   * [Cloning the repo and installing dependencies][clonerepo]
     * [Installing dependencies][installdeps]
     * [After installation][afterinstall]
