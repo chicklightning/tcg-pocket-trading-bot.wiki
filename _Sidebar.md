@@ -1,6 +1,6 @@
 # Table of Contents
 * [Home][home]
-* [Setting up your own bot][setup]
+* [Set up your own bot][setup]
     * [Introduction][intro]
         * [Updating or fixing the wiki][fixwiki]
         * [Risks of running your own bot locally][risks]
