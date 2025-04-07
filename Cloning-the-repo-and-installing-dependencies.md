@@ -2,7 +2,7 @@
 You will need to install the following major dependencies to get started:
 1. [Git](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-git)
 2. [Node.js](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-nodejs)
-3. [PostgreSQL]()
+3. [PostgreSQL](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-postgresql)
 4. [Discord]()
 
 ## Installing Git
@@ -29,4 +29,8 @@ PostgreSQL (also written often as Postgres) is the database system. It's what we
 
 ---
 
-## Installing
+## Installing Discord
+You probably have Discord installed already, but if you don't, you can download the installer [here](https://discord.com/download).
+
+### About Discord
+Discord is a VOIP (Voice Over IP) application that lets users communicate via text messages or voice/video calls. It provides a host of APIs that allow people like me to build bots like this. Bots can then read your messages or command requests and then respond to you via the app.
