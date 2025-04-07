@@ -1,7 +1,7 @@
 # Installing dependencies
 You will need to install the following major dependencies to get started:
 1. [Git](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-git)
-2. [Node.js](https://nodejs.org/en/download)
+2. [Node.js](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-nodejs)
 3. [PostgreSQL]()
 4. [Discord]()
 
@@ -21,4 +21,12 @@ Node.js is the framework used to create this project. It lets us create a projec
 
 ---
 
-## Installing 
+## Installing PostgreSQL
+To install PostgreSQL, go to their [Downloads](https://www.postgresql.org/download/) page. Use all of the default setup options during installation.
+
+### About PostgreSQL
+PostgreSQL (also written often as Postgres) is the database system. It's what we use to read and write information to our own database so we can persist data between sessions of the bot running (i.e. if the bot breaks and needs to be restarted, we can still see which users need certain cards without losing data). It helps us query for this information efficiently.
+
+---
+
+## Installing
