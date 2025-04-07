@@ -1,4 +1,4 @@
-Welcome to setting up your own Discord bot! I tried to write this guide to be as friendly to new users as possible, even if you don't have any experience coding. Setting up a bot like this for the first time isn't easy but it's also not to difficult. If this is your first time, it will hopefully only take an hour or so.
+Welcome to setting up your own Discord bot! I tried to write this guide to be as friendly to new users as possible, even if you don't have any experience coding. Setting up a bot like this for the first time isn't easy but it's also not too difficult. If this is your first time, it will hopefully only take an hour or so.
 
 ---
 
