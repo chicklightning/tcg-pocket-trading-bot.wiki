@@ -1,7 +1,4 @@
-Welcome to setting up your own Discord bot! I tried to write this guide to be as friendly to new users as possible, even if you don't have any experience coding. 
-
-### Updating or fixing the wiki
-If you find something missing, a typo, or think it could be clearer, feel free to create a [new issue](https://github.com/chicklightning/tcg-pocket-trading-bot/issues/new) in this repository and tag it with "documentation". Please be sure to include a link to the page and if possible, the paragraph in question that you would like to see fixed. Make it as descriptive as possible, and feel free to include links you think may be relevant.
+Welcome to setting up your own Discord bot! I tried to write this guide to be as friendly to new users as possible, even if you don't have any experience coding. Setting up a bot like this for the first time isn't easy but it's also not to difficult. If this is your first time, it will hopefully only take an hour or so.
 
 ---
 
