@@ -13,7 +13,7 @@ For each card "input" option, you can start typing the name of the card you want
 #### Multiple copies of a card
 If you want to add multiple copies of the same card, you must add them separately, i.e. first-card would be "Burmy from TL ♦️" and second-card would be "Burmy from TL ♦️" to add two copies of this card to your list.
 
-### Error states
+#### Error states
 If you attempt to add a card to your list that doesn't exist or was mistyped, the command will let you know in the response.
 
 ## /remove-cards
