@@ -2,6 +2,10 @@
 * [Home][home]
   * [Updating or fixing the wiki][fixwiki]
 * [User manual][usermanual]
+    * [Slash commands][slashcommands]
+      * [/add-cards][addcards]
+      * [/remove-cards][removecards]
+      * [/get-cards][getcards]
 * [Set up your own bot][setup]
   * [Introduction][intro]
     * [Risks of running your own bot locally][risks]
@@ -58,3 +62,7 @@
 [registercommands]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#register-bot-commands
 [runbot]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#run-the-bot
 [usermanual]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual
+[slashcommands]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#slash-commands
+[addcards]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#add-cards
+[removecards]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#remove-cards
+[getcards]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#get-cards
