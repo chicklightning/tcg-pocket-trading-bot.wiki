@@ -24,7 +24,7 @@ Node.js is the framework used to create this project. It lets us create a projec
 ---
 
 ## Installing PostgreSQL
-To install PostgreSQL, go to their [Downloads](https://www.postgresql.org/download/) page. Use all of the default setup options during installation. **IMPORTANT**: When prompted to create a superuser password, be sure to save this password somewhere. It will ensure you have access to all databases created locally!
+To install PostgreSQL, go to their [Downloads](https://www.postgresql.org/download/) page. Use all of the default setup options during installation EXCEPT do **not** opt to run Stack Builder after installation is finished. **IMPORTANT**: When prompted to create a superuser password, be sure to save this password somewhere. It will ensure you have access to all databases created locally!
 
 ### About PostgreSQL
 PostgreSQL (also written often as Postgres) is the database system. It's what we use to read and write information to our own database so we can persist data between sessions of the bot running (i.e. if the bot breaks and needs to be restarted, we can still see which users need certain cards without losing data). It helps us query for this information efficiently.
