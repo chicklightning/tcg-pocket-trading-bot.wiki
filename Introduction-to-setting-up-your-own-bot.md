@@ -1,7 +1,5 @@
 Welcome to setting up your own Discord bot! I tried to write this guide to be as friendly to new users as possible, even if you don't have any experience coding. Setting up a bot like this for the first time isn't easy but it's also not too difficult. If this is your first time, it will hopefully only take an hour or so.
 
----
-
 # Risks of running your own bot locally
 There are always risks with running software that connects to the internet, but especially so with software that processes unknown users' requests and runs on your personal hardware. You should make sure you understand the risks associated with setting up your own copy of this bot and running it locally (aka on hardware you own).
 
