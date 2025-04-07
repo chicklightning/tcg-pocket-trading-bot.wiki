@@ -7,7 +7,7 @@
   * [Cloning the repo and installing dependencies][clonerepo]
     * [Installing dependencies][installdeps]
     * [After installation][afterinstall]
-    * [Cloning the repository][clonerepo]
+    * [Cloning the repository][clonerepos]
   * [Creating your bot in the Discord Developer Portal][discorddevportal]
   * [Setting up your PostgreSQL database][postgres]
   * [Setting up your project environment variables][envvariables]
@@ -34,7 +34,7 @@
 [installgithub]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-github-for-desktop
 [aboutgithub]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#about-github-for-desktop
 [afterinstall]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#after-installation
-[clonerepo]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#cloning-the-repository
+[clonerepos]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#cloning-the-repository
 [discorddevportal]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Creating-your-bot-in-the-Discord-Developer-Portal
 [postgres]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-PostgreSQL-database
 [envvariables]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables
