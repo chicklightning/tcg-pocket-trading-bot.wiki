@@ -13,6 +13,9 @@
     * [Adding your bot to servers][addbot]
   * [Setting up your PostgreSQL database][postgres]
   * [Setting up your project environment variables][envvariables]
+    * [Create .env file][createenv]
+    * [Grab Discord token and client ID][discordtoken]
+    * [Add Postgres connection information][postgrestoken]
   * [Running the bot locally][runlocal]
 * [User manual][usermanual]
 
@@ -42,5 +45,8 @@
 [addbot]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Creating-your-bot-in-the-Discord-Developer-Portal#adding-your-bot-to-servers
 [postgres]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-PostgreSQL-database
 [envvariables]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables
+[createenv]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#create-env-file
+[discordtoken]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#grab-discord-token-and-client-id
+[postgrestoken]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#add-postgres-connection-information
 [runlocal]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally
 [usermanual]: https://github.com/myproject/wiki/User-manual
