@@ -1,6 +1,7 @@
 # Table of Contents
 * [Home][home]
   * [Updating or fixing the wiki][fixwiki]
+* [User manual][usermanual]
 * [Set up your own bot][setup]
   * [Introduction][intro]
     * [Risks of running your own bot locally][risks]
@@ -21,7 +22,6 @@
     * [Create database tables and scrape cards][dbtables]
     * [Register bot commands][registercommands]
     * [Run the bot][runbot]
-* [User manual][usermanual]
 
 [home]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki
 [fixwiki]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki#updating-or-fixing-the-wiki
