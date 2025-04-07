@@ -49,4 +49,13 @@ This provides a nice user interface for us to clone the repository and update it
 After installing every dependency, it is *highly* recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command terminal from anywhere, rather than using the programs where they are located.
 
 # Cloning the repository
-Now we need to get the bot files onto your computer.
+You will need to:
+1. Create a GitHub account [here](https://github.com/signup) (if you don't have one)
+1. Sign in to this account on GitHub for Desktop
+1. Go to the main page for this repository [here](https://github.com/chicklightning/tcg-pocket-trading-bot)
+1. Under the button "Code", select "Open in GitHub Desktop" (see image below)
+1. Choose a place to save the code to your computer that you can easily access later
+
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/6fa94fbb-e613-490e-98d8-1d1e60661749" />
+
+Now you're done setting up the initial dependencies and downloading the bot code! For the next step, go to [Creating your bot in the Discord Developer Portal](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Creating-your-bot-in-the-Discord-Developer-Portal).
