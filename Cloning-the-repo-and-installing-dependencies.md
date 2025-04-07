@@ -3,7 +3,7 @@ You will need to install the following major dependencies to get started:
 1. [Git](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-git)
 2. [Node.js](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-nodejs)
 3. [PostgreSQL](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-postgresql)
-4. [Discord]()
+4. [Discord](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Cloning-the-repo-and-installing-dependencies#installing-discord)
 
 ## Installing Git
 To install Git, you can follow their instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) or go directly to their [Downloads](https://git-scm.com/downloads) page. Use all of the default setup options during installation.
