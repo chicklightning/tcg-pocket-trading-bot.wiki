@@ -57,4 +57,4 @@
 [dbtables]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#create-database-tables-and-scrape-cards
 [registercommands]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#register-bot-commands
 [runbot]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#run-the-bot
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[usermanual]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual
