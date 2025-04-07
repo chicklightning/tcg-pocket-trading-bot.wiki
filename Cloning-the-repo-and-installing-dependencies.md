@@ -46,7 +46,7 @@ Go to the [Download](https://desktop.github.com/download/) page. Install with al
 This provides a nice user interface for us to clone the repository and update it when necessary instead of needing to use Git commands in the Command terminal.
 
 # After installation
-After installing every dependency, it is **highly* recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command terminal from anywhere, rather than using the programs where they are located.
+After installing every dependency, it is **highly** recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command terminal from anywhere, rather than using the programs where they are located.
 
 # Cloning the repository
 You will need to:
