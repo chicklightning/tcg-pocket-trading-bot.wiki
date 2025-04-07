@@ -19,6 +19,8 @@ Creating database tables will allow our code to write records to those tables fo
     - You should see a lot of text appear and some familiar Pokemon names, and at the end "[LOG] Successfully scraped ## tradeable cards."
     - If this step fails, go back to the instructions for [setting up your Postgres database](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-PostgreSQL-database) or [setting up your Postgres environment variables](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#add-postgres-connection-information) to make sure your bot can connect to the database
 
+**NOTE**: When new cards become available to trade, the script will be updated and pushed to the repo. You'll need to fetch the latest changes from the repository and run this script again. This will clear all of the cards in your database and recreate the entries (to support a possible case in the future where certain sets are no longer tradeable).
+
 # Register bot commands
 You now need to register the bot's slash commands with Discord. After running this script, it can take up to an hour for you to see your slash commands appear in servers where your bot is, or in private messages to your bot.
 
