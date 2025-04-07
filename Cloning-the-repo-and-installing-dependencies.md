@@ -24,7 +24,7 @@ Node.js is the framework used to create this project. It lets us create a projec
 ---
 
 ## Installing PostgreSQL
-To install PostgreSQL, go to their [Downloads](https://www.postgresql.org/download/) page. Use all of the default setup options during installation. *IMPORTANT*: When prompted to create a superuser password, be sure to save this password somewhere. It will ensure you have access to all databases created locally!
+To install PostgreSQL, go to their [Downloads](https://www.postgresql.org/download/) page. Use all of the default setup options during installation. **IMPORTANT**: When prompted to create a superuser password, be sure to save this password somewhere. It will ensure you have access to all databases created locally!
 
 ### About PostgreSQL
 PostgreSQL (also written often as Postgres) is the database system. It's what we use to read and write information to our own database so we can persist data between sessions of the bot running (i.e. if the bot breaks and needs to be restarted, we can still see which users need certain cards without losing data). It helps us query for this information efficiently.
@@ -46,7 +46,7 @@ Go to the [Download](https://desktop.github.com/download/) page. Install with al
 This provides a nice user interface for us to clone the repository and update it when necessary instead of needing to use Git commands in the Command terminal.
 
 # After installation
-After installing every dependency, it is *highly* recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command terminal from anywhere, rather than using the programs where they are located.
+After installing every dependency, it is **highly* recommended that you restart your computer. Many of these programs, when installed, change an environment variable on your computer called "PATH". This allows us to call these programs in the Command terminal from anywhere, rather than using the programs where they are located.
 
 # Cloning the repository
 You will need to:
