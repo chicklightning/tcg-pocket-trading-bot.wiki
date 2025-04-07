@@ -58,5 +58,5 @@ You will need to:
 
 <img width="683" alt="image" src="https://github.com/user-attachments/assets/6fa94fbb-e613-490e-98d8-1d1e60661749" />
 
-
+# Next steps
 Now you're done setting up the initial dependencies and downloading the bot code! For the next step, go to [Creating your bot in the Discord Developer Portal](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Creating-your-bot-in-the-Discord-Developer-Portal).
