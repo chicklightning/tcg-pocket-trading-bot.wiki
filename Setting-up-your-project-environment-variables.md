@@ -17,6 +17,4 @@ This is the file where we will store all of our important environment variables.
 
 This information lets us connect to Discord's API and send and receive information from users via the app, as well as registering our commands.
 
----
-
 #
