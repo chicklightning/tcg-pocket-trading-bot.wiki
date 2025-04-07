@@ -6,7 +6,7 @@ Now it's time for us to set up a local Postgres database so we can store user da
 1. Enter the superuser password to connect to your PostgreSQL server when prompted; opt to save the password and press "Ok"
 1. Right-click the line "Databases" and select "Create" then "Database..."
     - <img width="220" alt="image" src="https://github.com/user-attachments/assets/ee755ab7-7022-4b7f-bdc4-688278306e53" />
-1. Name the database "tcg-pocket-dev"
+1. Name the database "tcg-pocket-dev", like the name in the screenshot above
     - You can choose a different owner for this database other than "postgres" if you want; I created a new owner with a different password and assigned that owner to this database. But this is not necessary.
 1. Select "Save"
 
