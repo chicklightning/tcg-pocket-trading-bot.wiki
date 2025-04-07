@@ -53,7 +53,7 @@ You will need to:
 1. Create a GitHub account [here](https://github.com/signup) (if you don't have one)
 1. Sign in to this account on GitHub for Desktop
 1. Go to the main page for this repository [here](https://github.com/chicklightning/tcg-pocket-trading-bot)
-1. Under the button "Code", select "Open in GitHub Desktop" (see image below)
+1. Under the button "Code", select "Open with GitHub Desktop" (see image below)
 1. Choose a place to save the code to your computer that you can easily access later
 
 <img width="683" alt="image" src="https://github.com/user-attachments/assets/6fa94fbb-e613-490e-98d8-1d1e60661749" />
