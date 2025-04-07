@@ -17,6 +17,10 @@
     * [Grab Discord token and client ID][discordtoken]
     * [Add Postgres connection information][postgrestoken]
   * [Running the bot locally][runlocal]
+    * [Install node_modules][nodemodules]
+    * [Create database tables and scrape cards][dbtables]
+    * [Register bot commands][registercommands]
+    * [Run the bot][runbot]
 * [User manual][usermanual]
 
 [home]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki
@@ -49,4 +53,8 @@
 [discordtoken]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#grab-discord-token-and-client-id
 [postgrestoken]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Setting-up-your-project-environment-variables#add-postgres-connection-information
 [runlocal]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally
+[nodemodules]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#install-node_modules
+[dbtables]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#create-database-tables-and-scrape-cards
+[registercommands]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#register-bot-commands
+[runbot]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/Running-the-bot-locally#run-the-bot
 [usermanual]: https://github.com/myproject/wiki/User-manual
