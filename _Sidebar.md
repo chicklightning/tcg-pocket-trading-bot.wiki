@@ -6,11 +6,11 @@
         * [Risks of running your own bot locally][risks]
             * [Resources][risksresources]
             * [Security][riskssecurity]
-    *[Cloning the repo and installing dependencies][clonerepo]
-    *[Creating your bot in the Discord Developer Portal][discorddevportal]
-    *[Setting up your PostgreSQL database][postgres]
-    *[Setting up your project environment variables][envvariables]
-    *[Running the bot locally][runlocal]
+    * [Cloning the repo and installing dependencies][clonerepo]
+    * [Creating your bot in the Discord Developer Portal][discorddevportal]
+    * [Setting up your PostgreSQL database][postgres]
+    * [Setting up your project environment variables][envvariables]
+    * [Running the bot locally][runlocal]
 * [User manual][usermanual]
 
 [home]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki
