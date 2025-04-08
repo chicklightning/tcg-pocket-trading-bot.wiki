@@ -44,7 +44,7 @@ You can request to see another user's list of desired trade cards by typing thei
 If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response. This will stop working after a period of time, so you can't go back to all old messages and scroll.
 
 ## /start-trade
-This command lets you start a trade with another user. It will send a direct message to the other user letting them know you've started a trade with them. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
+This command lets you start a trade with another user. You must start a trade before offering a card. It will send a direct message to the other user letting them know you've started a trade with them. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Target
 You must specify another user to start the trade with or you cannot complete the command. You cannot have multiple open trades with the same user.
