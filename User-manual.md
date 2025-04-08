@@ -39,3 +39,9 @@ You can optionally filter the list based on rarity (1-5, 1 being ♦️, 2 being
 
 #### Target
 You can request to see another user's list of desired trade cards by typing their handle (using "@") in the "target" option.
+
+#### Pagination
+If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response.
+
+## /help
+This command gives you information on how to use other commands. The information is mostly copied directly from this wiki page, with a link to each section on this page based on the command info requested. Passing in no command tells you how to use "/help".
