@@ -45,3 +45,5 @@ If there are more than 25 cards in the returned list, the response is paginated 
 
 ## /help
 This command gives you information on how to use other commands. The information is mostly copied directly from this wiki page, with a link to each section on this page based on the command info requested. Passing in no command tells you how to use "/help".
+
+Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
