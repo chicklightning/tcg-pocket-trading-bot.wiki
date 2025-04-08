@@ -32,7 +32,7 @@ If you want to remove multiple copies of the same card, you must remove them sep
 If you attempt to remove a card from your list that was never in your list or remove more copies of a card than were in your list, the command will let you know in the response.
 
 ## /get-cards
-This command returns the list of cards you want other users to trade to you. Each card has a link to an image of the card. Response is visible to anyone in the channel where the command was called.
+This command returns a user's list of cards they wanted traded to them (the caller's own by default) Each card has a link to an image of the card. Response is visible to anyone in the channel where the command was called.
 
 #### Filtering
 You can optionally filter the list based on rarity (1-5, 1 being ♦️, 2 being ♦️♦️, etc., and 5 being ⭐) or on card set (i.e. Triumphant Light). You can only pick one rarity and/or one set, so you can show all ⭐ cards you want from Genetic Apex, but not all ♦️ and ♦️♦️ cards. The default filtering is all rarities and all card sets if you do not choose an option for either.
