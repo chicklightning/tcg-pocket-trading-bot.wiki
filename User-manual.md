@@ -41,7 +41,7 @@ You can optionally filter the list based on rarity (1-5, 1 being ♦️, 2 being
 You can request to see another user's list of desired trade cards by typing their handle (using "@") in the "target" option.
 
 #### Pagination
-If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response.
+If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response. This will stop working after a period of time, so you can't go back to all old messages and scroll.
 
 ## /start-trade
 This command lets you start a trade with another user.
@@ -57,6 +57,9 @@ This command lets you see your open (not completed) trades.
 
 #### Target
 You can specify a target and see if you have an open trade with this user. If you don't specify a target, you will see all of your open trades.
+
+#### Pagination
+If there are more than 10 trades in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response. This will stop working after a period of time, so you can't go back to all old messages and scroll.
 
 #### Error states
 If you specify a target and do not have an open trade with them, the bot will let you know in the response.
