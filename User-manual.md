@@ -44,16 +44,16 @@ You can request to see another user's list of desired trade cards by typing thei
 If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response. This will stop working after a period of time, so you can't go back to all old messages and scroll.
 
 ## /start-trade
-This command lets you start a trade with another user.
+This command lets you start a trade with another user. It will send a direct message to the other user letting them know you've started a trade with them. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Target
 You must specify another user to start the trade with or you cannot complete the command. You cannot have multiple open trades with the same user.
 
 #### Error states
-If you have an open trade with your target user and attempt to open another trade, the bot will let you know in the response.
+If you have an open trade with your target user and attempt to open another trade, the bot will let you know in the response and the other user will not receive a new direct message.
 
 ## /get-open-trades
-This command lets you see your open (not completed) trades.
+This command lets you see your open (not completed) trades. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Target
 You can specify a target and see if you have an open trade with this user. If you don't specify a target, you will see all of your open trades.
@@ -65,6 +65,6 @@ If there are more than 10 trades in the returned list, the response is paginated
 If you specify a target and do not have an open trade with them, the bot will let you know in the response.
 
 ## /help
-This command gives you information on how to use other commands. The information is mostly copied directly from this wiki page, with a link to each section on this page based on the command info requested. Passing in no command tells you how to use "/help".
+This command gives you information on how to use other commands. The information is mostly copied directly from this wiki page, with a link to each section on this page based on the command info requested. Passing in no command tells you how to use "/help". 
 
 Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
