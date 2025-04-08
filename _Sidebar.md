@@ -6,6 +6,10 @@
       * [/add-cards][addcards]
       * [/remove-cards][removecards]
       * [/get-cards][getcards]
+      * [/start-trade][starttrade]
+      * [/get-open-trades][gettrades]
+      * [/offer-card][offercard]
+      * [/help][help]
 * [Set up your own bot][setup]
   * [Introduction][intro]
     * [Risks of running your own bot locally][risks]
@@ -66,3 +70,7 @@
 [addcards]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#add-cards
 [removecards]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#remove-cards
 [getcards]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#get-cards
+[starttrade]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#start-trade
+[gettrades]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#get-open-trades
+[offercard]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#offer-card
+[help]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#help
