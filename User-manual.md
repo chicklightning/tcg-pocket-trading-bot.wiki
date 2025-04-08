@@ -64,6 +64,20 @@ If there are more than 10 trades in the returned list, the response is paginated
 #### Error states
 If you specify a target and do not have an open trade with them, the bot will let you know in the response.
 
+## /offer-card
+This command lets you offer a card to a user you have started a trade with. You must start a trade ([/start-trade](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#start-trade)) before offering a card. It will send a direct message to the other user letting them know you've updated your trade offer, and the card you've selected. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
+
+#### Target
+You must specify another user to send the offered card to. You can only send a card to a user you've started a trade with.
+
+#### Autocomplete
+For the card you want to offer, you can start typing the name of the card you want (like "sha" for "Shaymin") and a list of matching tradeable cards will appear. The list shown by default is the list of cards the other user wants (if they have any). There is an optional "filter-cards" option; this is set to "True" by default so the autocomplete options are only from your target user's desired cards list. If you want autocomplete options to be any tradeable card, set this option to "False".
+
+**NOTE**: The behavior here appears odd. If you set "filter-cards" to False, if no text is in the "card" input, the autocomplete will still only show the list of the target user's desired cards. This is just how Discord caches the "default" autocomplete list to show users when no text is written. I can't help it, sorry!
+
+#### Error states
+If you have an open trade with your target user and attempt to open another trade, the bot will let you know in the response and the other user will not receive a new direct message.
+
 ## /help
 This command gives you information on how to use other commands. The information is mostly copied directly from this wiki page, with a link to each section on this page based on the command info requested. Passing in no command tells you how to use "/help". 
 
