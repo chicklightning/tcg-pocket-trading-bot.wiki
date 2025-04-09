@@ -49,6 +49,9 @@ You can optionally filter the list based on rarity (1-5, 1 being ♦️, 2 being
 #### Target
 You can request to see another user's list of desired trade cards by typing their handle (using "@") in the "target" option.
 
+#### Visibility
+By default, the response of this command is only visible to you. If you want the response to be visible to all users in the channel, set the "visible-to-all" option to True.
+
 #### Pagination
 If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response. This will stop working after a period of time, so you can't go back to all old messages and scroll.
 
