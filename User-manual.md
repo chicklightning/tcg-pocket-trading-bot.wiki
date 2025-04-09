@@ -35,7 +35,7 @@ For each card "input" option, you can start typing the name of the card you want
 If you want to remove multiple copies of the same card, you must remove them separately, i.e. first-card would be "Burmy from TL ♦️" and second-card would be "Burmy from TL ♦️" to remove two copies of this card from your list.
 
 #### Error states
-If you attempt to remove a card from your list that was never in your list or remove more copies of a card than were in your list, the command will let you know in the response.
+If you attempt to remove a card from your list that was never in your list, the command will let you know in the response.
 
 ## /get-cards
 This command returns a user's list of cards they wanted traded to them (the caller's own by default) Each card has a link to an image of the card. Response is visible to anyone in the channel where the command was called.
