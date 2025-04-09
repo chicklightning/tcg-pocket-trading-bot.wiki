@@ -75,11 +75,15 @@ For the card you want to offer, you can start typing the name of the card you wa
 
 If the other user has already offered a card, the autocomplete options will be filtered to cards of a matching rarity from the other user's desired cards list if they have any, otherwise it will show all tradeable cards with a matching rarity.
 
-#### Autocomplete filter
-There is an optional "filter-cards" option; this is set to "True" by default so the autocomplete options are only from your target user's desired cards list. If you want autocomplete options to be any tradeable card, set this option to "False".
+#### Autocomplete filters
+There are two autocomplete filter options turned on by default:
+- `filter-to-target` filters card options based on what cards the target user has in their desired cards list
+- `filter-rarity` filters card options based on the rarity of what the other user has offered (if they've offered a card)
+
+The default is to only see cards in the other user's desired card list that match the rarity of the card they've offered to you. If they haven't offered you a card, you will see all of their desired cards.
 
 #### Weird autocomplete behavior
-**NOTE**: The filtering behavior here is weird depending on what order you enter the command options and what text is in the "card" option. Discord caches whatever autocomplete list you were shown FIRST when entering the command and you'll see this list whenever the "card" option has no text, even if you've updated the filter or changed the target user. If you start typing, your autocomplete options will match the filter-option and filters described above.
+**NOTE**: The filtering behavior here is weird depending on what order you enter the command options and what text is in the "card" option. Discord caches whatever autocomplete list you were shown FIRST when entering the command and you'll see this list whenever the "card" option has no text, even if you've updated the filter or changed the target user. If you start typing, your autocomplete options will match the options you expect to see from the filters you have turned on or off.
 
 #### Error states
 If you don't have a trade open with this user, the bot will let you know in the response.
