@@ -5,7 +5,7 @@ Here you can find a description of supported commands, how to use them, and expe
 This command lets you add cards to the list of cards you want other people to trade to you (so cards you need). Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
-This command can be called in DMs with the bot or in a server channel.
+This command can be called in DMs with the bot, DMs with other users, or in a server channel.
 
 #### Constraints
 You can add up to 10 cards at a time, and must add a minimum of one (1) card each time you use this command.
@@ -23,7 +23,7 @@ If you attempt to add a card to your list that doesn't exist or was mistyped, th
 This command lets you remove cards from the list of cards you want other people to trade to you (so cards you no longer need). Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
-This command can be called in DMs with the bot or in a server channel.
+This command can be called in DMs with the bot, DMs with other users, or in a server channel.
 
 #### Constraints
 You can remove up to 10 cards at a time, and must remove a minimum of one (1) card each time you use this command.
@@ -41,10 +41,12 @@ If you attempt to remove a card from your list that was never in your list, the 
 This command returns a user's list of cards they wanted traded to them (the caller's own by default). Each card has a link to an image of the card. Response is visible to anyone in the channel where the command was called.
 
 #### Scope
-This command can be called in DMs with the bot or in a server channel. You cannot target other users if it's called in the bot's DMs.
+This command can be called in DMs with the bot, DMs with other users, or in a server channel. You cannot target other users if it's called in the bot's DMs.
 
 #### Filtering
 You can optionally filter the list based on rarity (1-5, 1 being ♦️, 2 being ♦️♦️, etc., and 5 being ⭐) or on card set (i.e. Triumphant Light). You can only pick one rarity and/or one set, so you can show all ⭐ cards you want from Genetic Apex, but not all ♦️ and ♦️♦️ cards. The default filtering is all rarities and all card sets if you do not choose an option for either.
+
+If you select a target, you can opt to only show cards that they need that you don't also need by setting "filter-my-cards" to True. This is OFF by default.
 
 #### Target
 You can request to see another user's list of desired trade cards by typing their handle (using "@") in the "target" option.
@@ -59,7 +61,7 @@ If there are more than 25 cards in the returned list, the response is paginated 
 This command lets you start a trade with another user. You must start a trade before offering a card. It will send a direct message to the other user letting them know you've started a trade with them. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
-This command can be called in a server channel.
+This command can be called in DMs with other users or in a server channel.
 
 #### Target
 You must specify another user to start the trade with or you cannot complete the command. You cannot have multiple open trades with the same user.
@@ -71,7 +73,7 @@ If you have an open trade with your target user and attempt to open another trad
 This command lets you see your open (not completed) trades. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
-This command can be called in DMs with the bot or in a server channel. You cannot target other users if it's called in the bot's DMs.
+This command can be called in DMs with the bot, DMs with other users, or in a server channel. You cannot target other users if it's called in the bot's DMs.
 
 #### Target
 You can specify a target and see if you have an open trade with this user. If you don't specify a target, you will see all of your open trades.
@@ -86,7 +88,7 @@ If you specify a target and do not have an open trade with them, the bot will le
 This command lets you offer a card to a user you have started a trade with. You must start a trade ([/start-trade](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#start-trade)) before offering a card. It will send a direct message to the other user letting them know you've updated your trade offer, and the card you've selected. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
-This command can be called in a server channel.
+This command can be called in DMs with other users or in a server channel.
 
 #### Target
 You must specify another user to send the offered card to. You can only send a card to a user you've started a trade with.
@@ -111,13 +113,13 @@ The default is to only see cards in the other user's desired card list that matc
 If your autocomplete options stop matching what you expect to see, restart typing the command.
 
 #### Error states
-If you don't have a trade open with this user, the bot will let you know in the response.
+If you don't have a trade open with this user or you offer a card that doesn't exist (or mistyped the name), the bot will let you know in the response.
 
 ## /complete-trade
 This command lets you complete a trade started with another user. You don't need to be the user who started the trade to complete it. It will send a direct message to the other user letting them know you've completed the trade. If the card you received was in your desired cards list, the count for that card will be decreased by 1. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
-This command can be called in a server channel.
+This command can be called in DMs with other users or in a server channel.
 
 #### Target
 You must specify the other user you're completing the trade with. You can only complete a trade with a user you have an open trade with.
@@ -129,7 +131,7 @@ If you don't have a trade open with this user, or the trade is invalid (one or b
 This command lets you cancel a trade started with another user. You don't need to be the user who started the trade to cancel it. It will send a direct message to the other user letting them know you've canceled the trade. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
-This command can be called in a server channel.
+This command can be called in DMs with other users or in a server channel.
 
 #### Target
 You must specify the other user you're canceling the trade with. You can only cancel a trade with a user you have an open trade with.
