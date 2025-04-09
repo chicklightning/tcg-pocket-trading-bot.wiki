@@ -37,4 +37,4 @@ You're now ready to run the bot!
 
 You can shut off the bot by pressing Ctrl + C, then typing "y" to end the process, or it will shut off automatically when your computer shuts off.
 
-Your bot is now ready to receive commands and respond to users. Congrats! 🎊
+Your bot is now ready to receive commands and respond to users. Congrats! 🎊 If this guide helped you and you're running your own bot instance, I'd love to know about it and hear how it's going.
