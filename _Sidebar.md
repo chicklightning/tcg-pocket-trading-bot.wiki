@@ -9,6 +9,8 @@
       * [/start-trade][starttrade]
       * [/get-open-trades][gettrades]
       * [/offer-card][offercard]
+      * [/complete-trade][completetrade]
+      * [/cancel-trade][canceltrade]
       * [/help][help]
 * [Set up your own bot][setup]
   * [Introduction][intro]
@@ -73,4 +75,6 @@
 [starttrade]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#start-trade
 [gettrades]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#get-open-trades
 [offercard]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#offer-card
+[completetrade]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#complete-trade
+[canceltrade]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#cancel-trade
 [help]: https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#help
