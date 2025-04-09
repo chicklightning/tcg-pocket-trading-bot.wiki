@@ -75,12 +75,14 @@ For the card you want to offer, you can start typing the name of the card you wa
 
 If the other user has already offered a card, the autocomplete options will be filtered to cards of a matching rarity from the other user's desired cards list if they have any, otherwise it will show all tradeable cards with a matching rarity.
 
+#### Autocomplete filter
 There is an optional "filter-cards" option; this is set to "True" by default so the autocomplete options are only from your target user's desired cards list. If you want autocomplete options to be any tradeable card, set this option to "False".
 
-**NOTE**: The filtering behavior here is weird depending on what order you enter the command options and what text is in the "card" option. If there is no text in the "card" option, Discord caches whatever autocomplete list you were shown FIRST when entering the command. If you start typing, your autocomplete options will match the filter-option and filters described above.
+#### Weird autocomplete behavior
+**NOTE**: The filtering behavior here is weird depending on what order you enter the command options and what text is in the "card" option. Discord caches whatever autocomplete list you were shown FIRST when entering the command and you'll see this list whenever the "card" option has no text, even if you've updated the filter or changed the target user. If you start typing, your autocomplete options will match the filter-option and filters described above.
 
 #### Error states
-If you have an open trade with your target user and attempt to open another trade, the bot will let you know in the response and the other user will not receive a new direct message.
+If you don't have a trade open with this user, the bot will let you know in the response.
 
 ## /help
 This command gives you information on how to use other commands. The information is mostly copied directly from this wiki page, with a link to each section on this page based on the command info requested. Passing in no command tells you how to use "/help". 
