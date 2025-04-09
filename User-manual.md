@@ -71,9 +71,13 @@ This command lets you offer a card to a user you have started a trade with. You 
 You must specify another user to send the offered card to. You can only send a card to a user you've started a trade with.
 
 #### Autocomplete
-For the card you want to offer, you can start typing the name of the card you want (like "sha" for "Shaymin") and a list of matching tradeable cards will appear. The list shown by default is the list of cards the other user wants (if they have any). There is an optional "filter-cards" option; this is set to "True" by default so the autocomplete options are only from your target user's desired cards list. If you want autocomplete options to be any tradeable card, set this option to "False".
+For the card you want to offer, you can start typing the name of the card you want (like "sha" for "Shaymin") and a list of matching tradeable cards will appear. The list shown by default is the list of cards the other user wants if they have any, otherwise it will show the list of all cards.
 
-**NOTE**: The behavior here appears odd. If you set "filter-cards" to False, if no text is in the "card" input, the autocomplete will still only show the list of the target user's desired cards. This is just how Discord caches the "default" autocomplete list to show users when no text is written. I can't help it, sorry!
+If the other user has already offered a card, the autocomplete options will be filtered to cards of a matching rarity from the other user's desired cards list if they have any, otherwise it will show all tradeable cards with a matching rarity.
+
+There is an optional "filter-cards" option; this is set to "True" by default so the autocomplete options are only from your target user's desired cards list. If you want autocomplete options to be any tradeable card, set this option to "False".
+
+**NOTE**: The filtering behavior here is weird depending on what order you enter the command options and what text is in the "card" option. If there is no text in the "card" option, Discord caches whatever autocomplete list you were shown FIRST when entering the command. If you start typing, your autocomplete options will match the filter-option and filters described above.
 
 #### Error states
 If you have an open trade with your target user and attempt to open another trade, the bot will let you know in the response and the other user will not receive a new direct message.
