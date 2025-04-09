@@ -103,7 +103,31 @@ The default is to only see cards in the other user's desired card list that matc
 #### Weird autocomplete behavior
 **NOTE**: The filtering behavior here is weird depending on what order you enter the command options and what text is in the "card" option. Discord caches whatever autocomplete list you were shown FIRST when entering the command and you'll see this list whenever the "card" option has text you've entered before (like an empty "card" text box or just the letter "s"), even if you've updated the filter or changed the target user. If you start typing more of your query, your autocomplete options will match the options you expect to see from the filters you have turned on or off. This is unfortunately behavior I cannot change.
 
-If your autocomplete options stop matching what you expect to see, restart the command from scratch.
+If your autocomplete options stop matching what you expect to see, restart typing the command.
+
+#### Error states
+If you don't have a trade open with this user, the bot will let you know in the response.
+
+## /complete-trade
+This command lets you complete a trade started with another user. You don't need to be the user who started the trade to complete it. It will send a direct message to the other user letting them know you've completed the trade. If the card you received was in your desired cards list, the count for that card will be decreased by 1. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
+
+#### Scope
+This command can be called in a server channel.
+
+#### Target
+You must specify the other user you're completing the trade with. You can only complete a trade with a user you have an open trade with.
+
+#### Error states
+If you don't have a trade open with this user, or the trade is invalid (one or both of you have not offered a card, or the cards don't match in rarity) the bot will let you know in the response.
+
+## /cancel-trade
+This command lets you cancel a trade started with another user. You don't need to be the user who started the trade to cancel it. It will send a direct message to the other user letting them know you've canceled the trade. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
+
+#### Scope
+This command can be called in a server channel.
+
+#### Target
+You must specify the other user you're canceling the trade with. You can only cancel a trade with a user you have an open trade with.
 
 #### Error states
 If you don't have a trade open with this user, the bot will let you know in the response.
