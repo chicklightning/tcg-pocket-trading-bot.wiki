@@ -85,6 +85,8 @@ The default is to only see cards in the other user's desired card list that matc
 #### Weird autocomplete behavior
 **NOTE**: The filtering behavior here is weird depending on what order you enter the command options and what text is in the "card" option. Discord caches whatever autocomplete list you were shown FIRST when entering the command and you'll see this list whenever the "card" option has no text, even if you've updated the filter or changed the target user. If you start typing, your autocomplete options will match the options you expect to see from the filters you have turned on or off.
 
+In some cases if you have modified the filter options a few times or changed your target, the autocomplete options cached will NOT always match your filter options, even after you start typing. The best way to fix this is erasing your command and restarting it with the options you want.
+
 #### Error states
 If you don't have a trade open with this user, the bot will let you know in the response.
 
