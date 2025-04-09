@@ -38,7 +38,7 @@ If you want to remove multiple copies of the same card, you must remove them sep
 If you attempt to remove a card from your list that was never in your list, the command will let you know in the response.
 
 ## /get-cards
-This command returns a user's list of cards they wanted traded to them (the caller's own by default) Each card has a link to an image of the card. Response is visible to anyone in the channel where the command was called.
+This command returns a user's list of cards they wanted traded to them (the caller's own by default). Each card has a link to an image of the card. Response is visible to anyone in the channel where the command was called.
 
 #### Scope
 This command can be called in DMs with the bot or in a server channel. You cannot target other users if it's called in the bot's DMs.
