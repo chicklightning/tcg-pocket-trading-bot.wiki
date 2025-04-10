@@ -29,7 +29,7 @@ This command can be called in DMs with the bot, DMs with other users, or in a se
 You can remove up to 10 cards at a time, and must remove a minimum of one (1) card each time you use this command.
 
 #### Autocomplete
-For each card "input" option, you can start typing the name of the card you want (like "sha" for "Shaymin") and a list of matching tradeable cards will appear. You should select one of these options rather than typing your own, or the command will not remove the card.
+For each card "input" option, you can start typing the name of the card you want to remove (like "sha" for "Shaymin") and a list of matching cards from your desired cards list will appear. You should select one of these options rather than typing your own, or the command will not remove the card.
 
 #### Multiple copies of a card
 If you want to remove multiple copies of the same card, you must remove them separately, i.e. first-card would be "Burmy from TL ♦️" and second-card would be "Burmy from TL ♦️" to remove two copies of this card from your list.
