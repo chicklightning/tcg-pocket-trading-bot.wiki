@@ -42,6 +42,8 @@ If you want to remove multiple copies of the same card, you must remove them sep
 If you attempt to remove a card from your list that was never in your list, the command will let you know in the response.
 
 ## /get-cards
+![Gif showing user getting their list of desired cards list using this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/get-cards.gif?raw=true)
+
 This command returns a user's list of cards they wanted traded to them (the caller's own by default). Each card has a link to an image of the card. Response is visible to anyone in the channel where the command was called.
 
 #### Scope
