@@ -64,8 +64,6 @@ By default, the response of this command is only visible to you. If you want the
 If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response. This will stop working after a period of time, so you can't go back to all old messages and scroll.
 
 ## /start-trade
-![Gif showing user starting a trade with another user with this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/start-trade.gif?raw=true)
-
 This command lets you start a trade with another user. You must start a trade before offering a card. It will send a direct message to the other user letting them know you've started a trade with them. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
