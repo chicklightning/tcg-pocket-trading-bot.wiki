@@ -156,6 +156,8 @@ You must specify the other user you're canceling the trade with. You can only ca
 If you don't have a trade open with this user, the bot will let you know in the response.
 
 ## /help
+![Gif showing user calling help command without input and with input.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/help.gif?raw=true)
+
 This command gives you information on how to use other commands. The information is mostly copied directly from this wiki page, with a link to each section on this page based on the command info requested. Passing in no command tells you how to use "/help". 
 
 Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
