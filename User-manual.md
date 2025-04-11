@@ -64,6 +64,8 @@ By default, the response of this command is only visible to you. If you want the
 If there are more than 25 cards in the returned list, the response is paginated so you can scroll between pages in the list using the arrow buttons that appear at the bottom of the response. This will stop working after a period of time, so you can't go back to all old messages and scroll.
 
 ## /start-trade
+![Gif showing user starting a trade with another user with this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/start-trade.gif?raw=true)
+
 This command lets you start a trade with another user. You must start a trade before offering a card. It will send a direct message to the other user letting them know you've started a trade with them. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
@@ -76,6 +78,8 @@ You must specify another user to start the trade with or you cannot complete the
 If you have an open trade with your target user and attempt to open another trade, the bot will let you know in the response and the other user will not receive a new direct message.
 
 ## /get-open-trades
+![Gif showing user getting their list of open trades with other users with this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/get-open-trades.gif?raw=true)
+
 This command lets you see your open (not completed) trades. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
@@ -91,6 +95,8 @@ If there are more than 10 trades in the returned list, the response is paginated
 If you specify a target and do not have an open trade with them, the bot will let you know in the response.
 
 ## /offer-card
+![Gif showing user offering another user a card in an open trade using this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/offer-card.gif?raw=true)
+
 This command lets you offer a card to a user you have started a trade with. You must start a trade ([/start-trade](https://github.com/chicklightning/tcg-pocket-trading-bot/wiki/User-manual#start-trade)) before offering a card. It will send a direct message to the other user letting them know you've updated your trade offer, and the card you've selected. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
@@ -122,6 +128,8 @@ If your autocomplete options stop matching what you expect to see, restart typin
 If you don't have a trade open with this user or you offer a card that doesn't exist (or mistyped the name), the bot will let you know in the response.
 
 ## /complete-trade
+![Gif showing user completing a valid trade with another user with this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/complete-trade.gif?raw=true)
+
 This command lets you complete a trade started with another user. You don't need to be the user who started the trade to complete it. It will send a direct message to the other user letting them know you've completed the trade. If the card you received was in your desired cards list, the count for that card will be decreased by 1. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
@@ -134,6 +142,8 @@ You must specify the other user you're completing the trade with. You can only c
 If you don't have a trade open with this user, or the trade is invalid (one or both of you have not offered a card, or the cards don't match in rarity) the bot will let you know in the response.
 
 ## /cancel-trade
+![Gif showing user canceling an open trade with another user with this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/cancel-trade.gif?raw=true)
+
 This command lets you cancel a trade started with another user. You don't need to be the user who started the trade to cancel it. It will send a direct message to the other user letting them know you've canceled the trade. Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
