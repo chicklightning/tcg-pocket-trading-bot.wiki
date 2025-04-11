@@ -2,6 +2,8 @@ Here you can find a description of supported commands, how to use them, and expe
 
 # Slash commands
 ## /add-cards
+![Gif showing user adding cards to their desired cards list using this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/add-cards.gif?raw=true)
+
 This command lets you add cards to the list of cards you want other people to trade to you (so cards you need). Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
