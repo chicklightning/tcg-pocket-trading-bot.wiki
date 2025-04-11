@@ -110,7 +110,7 @@ For the card you want to offer, you can start typing the name of the card you wa
 
 If the other user has already offered a card, the autocomplete options will be filtered to cards of a matching rarity from the other user's desired cards list if they have any, otherwise it will show all tradeable cards with a matching rarity.
 
-Autocomplete will never suggest a card that you also need (a card in your list of desired cards).
+**Autocomplete will never suggest a card that you also need (a card in your list of desired cards).**
 
 #### Autocomplete filters
 There are two autocomplete filter options turned on by default:
