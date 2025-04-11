@@ -22,6 +22,8 @@ If you want to add multiple copies of the same card, you must add them separatel
 If you attempt to add a card to your list that doesn't exist or was mistyped, the command will let you know in the response.
 
 ## /remove-cards
+![Gif showing user removing cards from their desired cards list using this command.](https://github.com/chicklightning/tcg-pocket-trading-bot/blob/main/assets/bot-usage/remove-cards.gif?raw=true)
+
 This command lets you remove cards from the list of cards you want other people to trade to you (so cards you no longer need). Responses are ephemeral (only visible to the user who called the command) so they don't spam channels they're called in.
 
 #### Scope
